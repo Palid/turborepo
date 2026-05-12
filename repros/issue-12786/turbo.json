@@ -1,0 +1,14 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "generate": {
+      "inputs": ["package.json", ".env.bisect"],
+      "outputs": ["src/generated/**"]
+    },
+    "build": {
+      "dependsOn": ["^generate"],
+      "inputs": ["package.json", "src/**", ".env.bisect"],
+      "outputs": ["dist/**"]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "producer",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": { "generate": "bunx --bun tool generate --mode=double-fork" },
+  "dependencies": { "tool": "workspace:*" }
+}
